@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="home style.css" />
+<!-- Head tag madhe hi link taka -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Fonts (Poppins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f7fafb;
+            color: #17323d;
+        }
+
+        /* =========================
+           ABOUT PAGE
+        ========================= */
+
+        .about-page {
+            min-height: calc(100vh - 84px);
+            padding: 35px 5%;
+            display: flex;
+            align-items: center;
+        }
+
+        .about-container {
+            width: 100%;
+            max-width: 1250px;
+            margin: auto;
+        }
+
+        /* Main Heading */
+
+        .about-heading {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .about-heading h1 {
+            font-size: 34px;
+            font-weight: 700;
+            color: #064F66;
+            margin-bottom: 5px;
+        }
+
+        .about-heading p {
+            margin: 0;
+            color: #777;
+            font-size: 14px;
+        }
+
+        /* =========================
+           TOP ABOUT SECTION
+        ========================= */
+
+        .about-intro {
+            background: #ffffff;
+            border-radius: 15px;
+            padding: 25px 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+            border-left: 5px solid #064F66;
+            margin-bottom: 20px;
+        }
+
+        .about-intro h2 {
+            color: #064F66;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .about-intro p {
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 8px;
+            color: #555;
+        }
+
+        .qualification {
+            display: inline-block;
+            background: #064F66;
+            color: #ffffff;
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        /* =========================
+           EXPERIENCE
+        ========================= */
+
+        .experience-box {
+            background: #ffffff;
+            border-radius: 15px;
+            padding: 22px 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+            height: 100%;
+        }
+
+        .section-title {
+            color: #064F66;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .experience-number {
+            font-size: 27px;
+            font-weight: 700;
+            color: #064F66;
+            margin-bottom: 12px;
+        }
+
+        .experience-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .experience-list li {
+            font-size: 13px;
+            color: #555;
+            margin-bottom: 9px;
+        }
+
+        .experience-list i {
+            color: #064F66;
+            margin-right: 8px;
+        }
+
+        /* =========================
+           VISION MISSION
+        ========================= */
+
+        .vision-box,
+        .mission-box {
+            background: #ffffff;
+            border-radius: 15px;
+            padding: 22px 25px;
+            height: 100%;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+        }
+
+        .vision-box {
+            border-top: 4px solid #064F66;
+        }
+
+        .mission-box {
+            border-top: 4px solid #2d7d8f;
+        }
+
+        .vm-icon {
+            width: 42px;
+            height: 42px;
+            background: #064F66;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+        }
+
+        .vision-box p,
+        .mission-box p {
+            font-size: 13px;
+            line-height: 1.7;
+            color: #555;
+            margin: 0;
+        }
+
+        /* =========================
+           WHY CHOOSE ME
+        ========================= */
+
+        .why-section {
+            margin-top: 20px;
+        }
+
+        .why-title {
+            text-align: center;
+            color: #064F66;
+            font-size: 21px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .why-card {
+            background: #ffffff;
+            border-radius: 13px;
+            padding: 18px 15px;
+            text-align: center;
+            height: 100%;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            transition: 0.3s ease;
+        }
+
+        .why-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 22px rgba(0,0,0,0.10);
+        }
+
+        .why-card i {
+            font-size: 22px;
+            color: #064F66;
+            margin-bottom: 8px;
+        }
+
+        .why-card h5 {
+            font-size: 14px;
+            font-weight: 600;
+            color: #17323d;
+            margin-bottom: 5px;
+        }
+
+        .why-card p {
+            font-size: 11px;
+            line-height: 1.5;
+            color: #777;
+            margin: 0;
+        }
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media (max-width: 991px) {
+
+            .about-page {
+                padding: 30px 20px;
+                display: block;
+            }
+
+            .about-heading h1 {
+                font-size: 28px;
+            }
+
+            .about-intro,
+            .experience-box,
+            .vision-box,
+            .mission-box {
+                margin-bottom: 18px;
+            }
+
+        }
+
+        @media (max-width: 576px) {
+
+            .about-page {
+                padding: 25px 15px;
+            }
+
+            .about-heading h1 {
+                font-size: 25px;
+            }
+
+            .about-intro {
+                padding: 20px;
+            }
+
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-custom-blue sticky-top py-2">
+        <div class="container-fluid px-lg-4 d-flex align-items-center justify-content-between">
+            
+            <!-- Left Corner: Main Logo (Relative Path Fixed) -->
+            <a class="navbar-brand me-4 d-flex align-items-center" href="#home">
+                <img src="NR logo.png" alt="RN Logo" class="main-logo" width="100" height="100" />
+            </a>
+
+            <!-- Mobile Toggle Button -->
+            <button class="navbar-toggler me-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Center Nav Links -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav d-flex align-items-center gap-3 gap-lg-4 my-2 my-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link nav-custom-link" href="index.html">HOME</a>
+                    </li>
+                    <li class="nav-item text-nowrap">
+                        <a class="nav-link nav-custom-link" href="ABOUT ME.html">ABOUT ME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-custom-link" href="services.html">SERVICES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-custom-link" href="Contact.html">CONTACT</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Right Corner: Secondary Logo / Growth Icon -->
+            <div class="d-flex align-items-center ms-2">
+                <a href="#home" class="d-flex align-items-center">
+                    <img src="growth.png" alt="Growth Logo" class="corner-logo" />
+                </a>
+            </div>
+
+        </div>
+    </nav>
+
+
+
+
+<section class="about-page">
+
+    <div class="about-container">
+
+        <!-- Heading -->
+
+        <div class="about-heading">
+
+            <h1>About Me</h1>
+
+            <p>
+                Professional Accounting & Financial Support
+            </p>
+
+        </div>
+
+
+        <!-- About Me -->
+
+        <div class="about-intro">
+
+            <h2>About Me</h2>
+
+            <p>
+                With over <strong>16 years of hands-on experience</strong>
+                in accounting and finance operations, I provide practical
+                and reliable accounting support to businesses.
+            </p>
+
+            <p>
+                My focus is on maintaining accurate financial records,
+                timely compliance, and meaningful financial information
+                for better business decisions.
+            </p>
+
+            <span class="qualification">
+                B.Com Graduate & CMA Finalist
+            </span>
+
+        </div>
+
+
+        <!-- Experience + Vision + Mission -->
+
+        <div class="row g-3">
+
+            <!-- Experience -->
+
+            <div class="col-lg-4">
+
+                <div class="experience-box">
+
+                    <h3 class="section-title">
+                        My Experience
+                    </h3>
+
+                    <div class="experience-number">
+                        16+ Years
+                    </div>
+
+                    <ul class="experience-list">
+
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            Bookkeeping & Accounting
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            AP / AR Management
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            Reconciliations
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            Payroll Management
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            MIS & Financial Reporting
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- Vision -->
+
+            <div class="col-lg-4">
+
+                <div class="vision-box">
+
+                    <div class="vm-icon">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+
+                    <h3 class="section-title">
+                        My Vision
+                    </h3>
+
+                    <p>
+                        To empower businesses with accurate,
+                        transparent, and seamless financial operations,
+                        helping them make informed decisions and achieve
+                        long-term growth.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Mission -->
+
+            <div class="col-lg-4">
+
+                <div class="mission-box">
+
+                    <div class="vm-icon">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+
+                    <h3 class="section-title">
+                        My Mission
+                    </h3>
+
+                    <p>
+                        To deliver reliable accounting and compliance
+                        support with accuracy and timely execution,
+                        reducing the stress of financial management
+                        for clients.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Why Choose Me -->
+
+        <div class="why-section">
+
+            <h2 class="why-title">
+                Why Choose Me
+            </h2>
+
+            <div class="row g-3">
+
+                <!-- Accuracy -->
+
+                <div class="col-6 col-lg-3">
+
+                    <div class="why-card">
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                        <h5>Accuracy</h5>
+
+                        <p>
+                            Accurate and well-maintained
+                            financial records.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Timely Support -->
+
+                <div class="col-6 col-lg-3">
+
+                    <div class="why-card">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                        <h5>Timely Support</h5>
+
+                        <p>
+                            Meeting accounting and
+                            compliance deadlines.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Confidentiality -->
+
+                <div class="col-6 col-lg-3">
+
+                    <div class="why-card">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <h5>Confidentiality</h5>
+
+                        <p>
+                            Protecting sensitive
+                            financial information.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Insights -->
+
+                <div class="col-6 col-lg-3">
+
+                    <div class="why-card">
+
+                        <i class="fa-solid fa-chart-line"></i>
+
+                        <h5>Actionable Insights</h5>
+
+                        <p>
+                            Clear MIS reports for
+                            better decisions.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <!-- Bootstrap Bundle JS -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"></script>
+
+</body>
+</html>

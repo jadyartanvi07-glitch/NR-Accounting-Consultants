@@ -1,0 +1,631 @@
+/* Google Fonts Import (Poppins Font) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+
+
+
+/* फिक्स साईझ ऐवजी टक्केवारी वापरा */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto; /* इमेज स्क्रीनच्या बाहेर जात नाही */
+}
+
+
+/* =========================
+   CURVED NAVBAR
+========================= */
+
+.bg-custom-blue {
+    position: relative;
+    height: 82px;
+    width: 100%;
+
+    background: #0B4051 !important;
+
+    padding: 0 5%;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+
+    z-index: 1000;
+}
+
+
+/* WHITE CURVED LEFT AREA */
+
+.bg-custom-blue::before {
+    content: "";
+
+    position: absolute;
+
+    left: -80px;
+    top: -150px;
+
+    width: 520px;
+    height: 300px;
+
+    background: #ffffff;
+
+    border-radius: 0 0 55% 45%;
+
+    transform: rotate(30deg);
+
+    z-index: 1;
+}
+
+
+/* NAVBAR CONTENT */
+
+.bg-custom-blue .container-fluid {
+    position: relative;
+    z-index: 5;
+
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+}
+
+
+/* LOGO */
+
+.navbar-brand {
+    position: relative;
+    z-index: 10;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0;
+    margin: 0;
+}
+
+.main-logo {
+    height: 60px;
+    width: auto;
+
+    object-fit: contain;
+
+    display: block;
+
+    border-radius: 0;
+}
+
+
+/* NAVIGATION */
+
+.navbar-nav {
+    margin-left: auto;
+
+    display: flex;
+    align-items: center;
+
+    gap: 38px;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    padding: 8px 0 !important;
+
+    position: relative;
+
+    transition: 0.3s ease;
+}
+
+
+/* HOVER */
+
+.navbar-nav .nav-link:hover {
+    color: #FFD21F !important;
+}
+
+
+/* ACTIVE */
+
+.navbar-nav .nav-link.active {
+    color: #FFD21F !important;
+}
+
+
+/* ACTIVE UNDERLINE */
+
+.navbar-nav .nav-link.active::after {
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+    bottom: 0;
+
+    transform: translateX(-50%);
+
+    width: 18px;
+    height: 3px;
+
+    background: #FFD21F;
+
+    border-radius: 5px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 991px) {
+
+    .bg-custom-blue {
+        height: 72px;
+        padding: 0 20px;
+    }
+
+    .bg-custom-blue::before {
+        left: -120px;
+        top: -100px;
+
+        width: 400px;
+        height: 220px;
+    }
+
+    .main-logo {
+        height: 52px;
+    }
+
+    .navbar-nav {
+        gap: 5px;
+        margin-top: 10px;
+    }
+}
+
+/* Right Corner Logo Styling */
+.corner-logo {
+    height: 45px;
+    width: 45px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Nav Links - Modern Professional Styling */
+.nav-custom-link {
+    font-family: 'Poppins', sans-serif !important;
+    color: #f8f8f8 !important;
+    font-size: 0.95rem !important;
+    font-weight: 500 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1.2px !important;
+    padding: 8px 16px !important;
+    position: relative;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Animated Gold Underline on Hover */
+.nav-custom-link::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: 2px;
+    left: 50%;
+    background-color: #FFD700;
+    transition: all 0.3s ease-in-out;
+    transform: translateX(-50%);
+}
+
+/* Hover Effect - Text Color Change & Gold Line Expansion */
+.nav-custom-link:hover {
+    color: #FFD700 !important;
+    opacity: 0.95;
+}
+
+.nav-custom-link:hover::after {
+    width: 60%;
+}
+
+
+
+
+
+
+
+/* Carousel Text Alignment - डाव्या बाजूला सेट करण्यासाठी */
+.carousel-caption {
+    position: absolute;
+    top: 10%;
+    right: 5%;
+    left: auto;
+    bottom: auto;
+
+    width: 45%;
+    text-align: left;
+
+    padding: 20px;
+}
+
+/* Slide 1 - Black & Bold Text with Shadow for Visibility */
+.slide-caption-1 h2,
+.slide-caption-1 h5,
+.slide-caption-1 p {
+    color: #000000 !important;
+    font-weight: 700 !important;
+    text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.8) !important; /* व्हाईट ग्लोमुळे मजकूर उठून दिसेल */
+}
+
+/* Slide 2 - Deep Navy Blue Text */
+.slide-caption-2 h2,
+.slide-caption-2 h5,
+.slide-caption-2 p {
+    color: #0F172A !important;
+    font-weight: 700 !important;
+    text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Slide 3 - Vibrant Gold Text */
+.slide-caption-3 h2,
+.slide-caption-3 h5,
+.slide-caption-3 p {
+    color: #FFD700 !important;
+    font-weight: 700 !important;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9) !important; /* डार्क शॅडोमुळे गोल्ड कलर हायलाईट होईल */
+}
+
+/* Left Keyframe Animation */
+@keyframes slideInFromLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-100px); /* डाव्या कोपऱ्यातून बाहेरून येईल */
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);      /* मूळ जागेवर येईल */
+    }
+}
+
+/* जेव्हा स्लाइड Active होईल तेव्हाच ॲनिमेशन चालू होईल */
+.carousel-item.active .carousel-caption h2,
+.carousel-item.active .carousel-caption h5 {
+    animation: slideInFromLeft 0.8s ease-out forwards;
+}
+
+.carousel-item.active .carousel-caption p {
+    animation: slideInFromLeft 1s ease-out 0.2s forwards; /* थोड्या वेळाने येईल */
+    opacity: 0; /* सुरुवातीला अदृश्य */
+}
+
+.carousel-item.active .carousel-caption .btn {
+    animation: slideInFromLeft 1.2s ease-out 0.4s forwards; /* बटण शेवटी येईल */
+    opacity: 0;
+}
+
+
+/* Title Styling */
+.section-title {
+    color: #075270;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Category Cards */
+.cat-card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    padding: 15px 10px;
+    border-radius: 6px;
+    font-weight: 600;
+    color: #075270;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.cat-card:hover {
+    border-color: #075270;
+    background-color: #075270;
+    color: #FFD700;
+    transform: translateY(-3px);
+}
+
+ 
+.service-card {
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-img {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.service-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    text-align: center;
+}
+
+.service-body h5 {
+    color: #075270;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.service-body p {
+    font-size: 0.9rem;
+    color: #0a0606;
+    flex-grow: 1;
+}
+ 
+.sub-title-text {
+    color: #e0e0e0 !important; /* Light Grey / White shade sathi */
+    font-family: 'Poppins', sans-serif !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.5px;
+}
+
+.btn-service {
+    background-color: #075270;
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 4px;
+    padding: 8px 15px;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-service:hover {
+    background-color: #FFD700;
+    color: #075270;
+}
+
+/* Feature Icons Section */
+.feature-icon {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.feature-item h6 {
+    color: #075270;
+    font-weight: 600;
+}
+
+/* Highlight Banner Box */
+.highlight-banner {
+    background-color: #075270;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.highlight-banner ul li {
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+
+ 
+.text-navy {
+    color: #075270 !important;
+}
+
+.service-detail-card {
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #ffffff;
+}
+
+.service-detail-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 24px rgba(7, 82, 112, 0.15) !important;
+}
+
+.service-icon-box {
+    font-size: 2.5rem;
+    line-height: 1;
+}
+
+.fs-7 {
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+
+
+/* Card Fade-In Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.service-detail-card {
+    animation: fadeInUp 0.6s ease-out forwards;
+}
+
+/* Staggered Delay - प्रत्येक कार्ड एकापाठोपाठ ॲनिमेट होईल */
+.col-12:nth-child(1) .service-detail-card { animation-delay: 0.1s; }
+.col-12:nth-child(2) .service-detail-card { animation-delay: 0.2s; }
+.col-12:nth-child(3) .service-detail-card { animation-delay: 0.3s; }
+.col-12:nth-child(4) .service-detail-card { animation-delay: 0.4s; }
+.col-12:nth-child(5) .service-detail-card { animation-delay: 0.5s; }
+.col-12:nth-child(6) .service-detail-card { animation-delay: 0.6s; }
+.col-12:nth-child(7) .service-detail-card { animation-delay: 0.7s; }
+.col-12:nth-child(8) .service-detail-card { animation-delay: 0.8s; }
+.col-12:nth-child(9) .service-detail-card { animation-delay: 0.9s; }
+
+
+#services-page {
+    background: linear-gradient(rgba(100, 101, 103, 0.92), rgba(97, 98, 100, 0.92)), 
+                url('unsplash7.jpg') center/cover no-repeat fixed !important;
+}
+
+
+
+
+
+/* About Page Custom Styling */
+#about-page {
+    background: linear-gradient(rgba(100, 101, 103, 0.92), rgba(97, 98, 100, 0.92)), 
+                url('unsplash7.jpg') center/cover no-repeat fixed !important;
+}
+
+.border-gold {
+    border-color: #FFD700 !important;
+}
+
+.text-gold {
+    color: #D4AF37 !important;
+}
+
+.bg-custom-blue {
+    background-color: #075270 !important;
+}
+
+/* Bullet Icons Alignment */
+.service-detail-card ul li i {
+    width: 20px;
+}
+/* Subtitle H3 Styling */
+.sub-title-text {
+    color: #fcfeff !important; /* Light Grey / White shade sathi */
+    font-family: 'Poppins', sans-serif !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.5px;
+}
+/* About Page Background Image with Overlay */
+#about-page {
+    background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(56, 55, 55, 0.85)), 
+                url('unsplash7.jpg') center/cover no-repeat fixed !important;
+    min-height: 100vh;
+}
+
+/* Animated Bio Card Styles */
+.animated-bio-card {
+    position: relative;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+/* Hover Effect - Border Expansion & Subtle Lift */
+.animated-bio-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgb(246, 247, 247) !important;
+    border-start-color: #FFD700 !important;
+}
+
+/* Badge Pulse Animation */
+@keyframes pulseGlow {
+    0% {
+        box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4);
+    }
+    70% {
+        box-shadow: 0 0 0 8px rgba(212, 175, 55, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(212, 175, 55, 0);
+    }
+}
+
+.floating-badge {
+    animation: pulseGlow 2s infinite;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.animated-bio-card:hover .floating-badge {
+    transform: scale(1.05);
+}
+
+/* Entrance Slide-Up Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* ================================
+   ABOUT & CONTACT PAGE BACKGROUND
+================================ */
+
+/* लॅपटॉप आणि मोठ्या स्क्रीनसाठी मूळ CSS */
+.sidebar {
+  width: 30%;
+  float: left;
+}
+.main-content {
+  width: 70%;
+  float: left;
+}
+
+/* मोबाईल स्क्रीनसाठी अचूक सेटिंग */
+@media (max-width: 991px) {
+
+    .bg-custom-blue {
+        height: auto !important; /* मोबाईलवर नेव्हबारची उंची ऑटोमॅटिक अ‍ॅडजस्ट होईल */
+        padding: 10px 20px;
+    }
+
+    .bg-custom-blue::before {
+        left: -120px;
+        top: -100px;
+        width: 400px;
+        height: 220px;
+    }
+
+    .main-logo {
+        height: 48px;
+    }
+
+    /* मोबाईलवर क्लिक केल्यावर उघडणाऱ्या बॉक्सची स्टाईल */
+    .navbar-collapse {
+        background-color: #0B4051; /* बॅकग्राउंड कलर */
+        padding: 15px;
+        border-radius: 8px;
+        margin-top: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    /* मोबाईलवर नेव्हिगेशन लिंक्स एकाखाली एक येण्यासाठी */
+    .navbar-nav {
+        flex-direction: column !important; /* अत्यंत महत्त्वाचे: लिंक्स एकाखाली एक येतील */
+        align-items: flex-start !important;
+        gap: 12px !important;
+        margin-top: 5px;
+        margin-left: 0 !important;
+    }
+
+    .nav-custom-link {
+        padding: 5px 0 !important;
+    }
+}
