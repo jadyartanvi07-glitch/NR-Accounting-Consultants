@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank You - RN Accounting Consultants</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: linear-gradient(135deg, #f0f6f8 0%, #e1edf1 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Floating subtle background circles */
+    .bg-circle {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(6, 79, 102, 0.06);
+      animation: floatBg 6s ease-in-out infinite alternate;
+      z-index: 0;
+    }
+    .bg-circle.one {
+      width: 260px;
+      height: 260px;
+      top: -60px;
+      left: -60px;
+    }
+    .bg-circle.two {
+      width: 320px;
+      height: 320px;
+      bottom: -90px;
+      right: -70px;
+      animation-delay: 2s;
+    }
+
+    @keyframes floatBg {
+      0% { transform: translateY(0) scale(1); }
+      100% { transform: translateY(20px) scale(1.06); }
+    }
+
+    /* Main Card */
+    .thank-you-card {
+      position: relative;
+      z-index: 2;
+      background: #ffffff;
+      width: 100%;
+      max-width: 500px;
+      padding: 46px 34px;
+      border-radius: 18px;
+      box-shadow: 0 18px 45px rgba(6, 79, 102, 0.14);
+      border-top: 5px solid #064F66;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(30px) scale(0.96);
+      animation: cardEntrance 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes cardEntrance {
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    /* Animated Checkmark Circle */
+    .checkmark-wrapper {
+      width: 84px;
+      height: 84px;
+      margin: 0 auto 22px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .pulse-ring {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: rgba(21, 128, 61, 0.18);
+      animation: pulseRing 2s ease-out infinite;
+    }
+
+    @keyframes pulseRing {
+      0% {
+        transform: scale(0.9);
+        opacity: 0.8;
+      }
+      100% {
+        transform: scale(1.45);
+        opacity: 0;
+      }
+    }
+
+    .checkmark-svg {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      display: block;
+      stroke-width: 3;
+      stroke: #15803d;
+      stroke-miterlimit: 10;
+      box-shadow: inset 0px 0px 0px #15803d;
+      animation: fillCircle 0.4s ease-in-out 0.35s forwards, scaleBounce 0.35s ease-in-out 0.85s both;
+      position: relative;
+      z-index: 2;
+    }
+
+    .checkmark-circle {
+      stroke-dasharray: 166;
+      stroke-dashoffset: 166;
+      stroke-width: 3;
+      stroke-miterlimit: 10;
+      stroke: #15803d;
+      fill: #ffffff;
+      animation: strokeAnim 0.6s cubic-bezier(0.65, 0, 0.45, 1) 0.15s forwards;
+    }
+
+    .checkmark-check {
+      transform-origin: 50% 50%;
+      stroke-dasharray: 48;
+      stroke-dashoffset: 48;
+      stroke: #ffffff;
+      stroke-width: 3.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      animation: strokeAnim 0.35s cubic-bezier(0.65, 0, 0.45, 1) 0.65s forwards;
+    }
+
+    @keyframes strokeAnim {
+      100% { stroke-dashoffset: 0; }
+    }
+
+    @keyframes fillCircle {
+      100% { box-shadow: inset 0px 0px 0px 45px #15803d; }
+    }
+
+    @keyframes scaleBounce {
+      0%, 100% { transform: none; }
+      50% { transform: scale3d(1.1, 1.1, 1); }
+    }
+
+    /* Text Stagger Animation */
+    .brand-tag {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #D4AF37;
+      margin-bottom: 8px;
+      opacity: 0;
+      animation: fadeUp 0.5s ease 0.4s forwards;
+    }
+
+    h1 {
+      color: #064F66;
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      opacity: 0;
+      animation: fadeUp 0.5s ease 0.55s forwards;
+    }
+
+    p {
+      color: #475569;
+      font-size: 15.5px;
+      line-height: 1.7;
+      margin-bottom: 28px;
+      opacity: 0;
+      animation: fadeUp 0.5s ease 0.7s forwards;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Button */
+    .home-btn {
+      display: inline-block;
+      padding: 13px 28px;
+      background: #064F66;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      transition: all 0.3s ease;
+      box-shadow: 0 6px 16px rgba(6, 79, 102, 0.22);
+      opacity: 0;
+      animation: fadeUp 0.5s ease 0.85s forwards;
+    }
+
+    .home-btn:hover {
+      background: #043b4d;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(6, 79, 102, 0.3);
+      color: #D4AF37;
+    }
+
+    /* Confetti Pieces */
+    .confetti {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      top: -10px;
+      opacity: 0.85;
+      border-radius: 2px;
+      z-index: 1;
+      animation: confettiFall linear forwards;
+    }
+
+    @keyframes confettiFall {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(105vh) rotate(540deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="thank-you-card">
+    <h1>Thank You</h1>
+    <p>Thank you for choosing us, and we will inform you soon.</p>
+    <a href="index.html" class="home-btn">Go to Home Page</a>
+  </div>
+
+</body>
+</html>
